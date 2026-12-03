@@ -1,4 +1,22 @@
 {
+  "dev-2026-11": {
+    "x86_64-linux": {
+      "url": "https://github.com/DanielGavin/ols/releases/download/dev-2026-11/ols-x86_64-unknown-linux-gnu.zip",
+      "sha256": "kEraQbj9bjX2ZArSdJDZsU2y9IZtFlRkKiHrE+luF3c="
+    },
+    "aarch64-linux": {
+      "url": "https://github.com/DanielGavin/ols/releases/download/dev-2026-11/ols-arm64-unknown-linux-gnu.zip",
+      "sha256": "Dasb9qN3Pavo8ZdNWuPDUZLcT15PeNrRvlxYKpOXGrE="
+    },
+    "x86_64-darwin": {
+      "url": "https://github.com/DanielGavin/ols/releases/download/dev-2026-11/ols-x86_64-darwin.zip",
+      "sha256": "/8kPZmdIWPzhMAvWtC7P7ihP4/bhnpfsAhIEw1qiBvc="
+    },
+    "aarch64-darwin": {
+      "url": "https://github.com/DanielGavin/ols/releases/download/dev-2026-11/ols-arm64-darwin.zip",
+      "sha256": "WMlHYwjMixXRIiO/h1GMG5SqLPJPY0SnVRUHvwJe1WA="
+    }
+  },
   "dev-2026-10": {
     "x86_64-linux": {
       "url": "https://github.com/DanielGavin/ols/releases/download/dev-2026-10/ols-x86_64-unknown-linux-gnu.zip",
@@ -218,19 +236,19 @@
   "nightly": {
     "x86_64-linux": {
       "url": "https://github.com/DanielGavin/ols/releases/download/nightly/ols-x86_64-unknown-linux-gnu.zip",
-      "sha256": "xosB2IgOimcBo2/pLQzLO4f1CvRZdG733vqRt/3xspg="
+      "sha256": "8/CN4CJFlCMytvHYjoOgG2ylbiX0iOZjQ9APg9Afv0g="
     },
     "aarch64-linux": {
       "url": "https://github.com/DanielGavin/ols/releases/download/nightly/ols-arm64-unknown-linux-gnu.zip",
-      "sha256": "peDXfrl6dfrkeX7DzHqZ4e+lp8xusIajCAZ1/Ezl/ao="
+      "sha256": "3Td+QqsYA4LiEETVmEUaw4vnNeacw5oqlUu7PMHt5kU="
     },
     "x86_64-darwin": {
       "url": "https://github.com/DanielGavin/ols/releases/download/nightly/ols-x86_64-darwin.zip",
-      "sha256": "xUiz79uI/PsRs8aNNpE2hP1kT6isYYXbZpWiQ08dkaQ="
+      "sha256": "iNu9il4uxsBUFNhtasrYuz1kESRs3T/0KvbFDdScOGk="
     },
     "aarch64-darwin": {
       "url": "https://github.com/DanielGavin/ols/releases/download/nightly/ols-arm64-darwin.zip",
-      "sha256": "2z1hgPW7wPE6mALa6KvVC3YXM7RPwjtZnS4gI9cF2j4="
+      "sha256": "qW+ETjZTkPviRTJfjZqqsffWIzCSk2rKtkKk3OSPnjw="
     }
   }
 }

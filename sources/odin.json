@@ -1,4 +1,18 @@
 {
+  "dev-2026-12": {
+    "x86_64-linux": {
+      "url": "https://github.com/odin-lang/Odin/releases/download/dev-2026-12/odin-linux-amd64-dev-2026-12.tar.gz",
+      "sha256": "03rh0ll5gdgf5n8ir9hgj094icvbr4wmqaj34776mxa38mi09gf0"
+    },
+    "aarch64-linux": {
+      "url": "https://github.com/odin-lang/Odin/releases/download/dev-2026-12/odin-linux-arm64-dev-2026-12.tar.gz",
+      "sha256": "1xmrr2hbgri7a70kihr6nf107fdpvs5y37riawy6kc0v05y82dab"
+    },
+    "aarch64-darwin": {
+      "url": "https://github.com/odin-lang/Odin/releases/download/dev-2026-12/odin-macos-arm64-dev-2026-12.tar.gz",
+      "sha256": "1c1w79hylcl5kp4j8a8z7m5z14ya304a2xchmdjcrk19kkm72q39"
+    }
+  },
   "dev-2026-11a": {
     "x86_64-linux": {
       "url": "https://github.com/odin-lang/Odin/releases/download/dev-2026-11a/odin-linux-amd64-dev-2026-11a.tar.gz",

@@ -12,8 +12,8 @@ prebuilt release artifacts and wraps them so they work on NixOS (correct
 Two overlays, each adding a versioned package set indexed by the upstream
 release tag:
 
-- `odin-bin.<tag>.latest` — the Odin compiler (e.g. `odin-bin."dev-2026-06".latest`)
-- `ols-bin.<tag>.latest` — the OLS language server (e.g. `ols-bin."dev-2026-05".latest`)
+- `odin-bin.<tag>` — the Odin compiler (e.g. `odin-bin."dev-2026-12"`)
+- `ols-bin.<tag>` — the OLS language server (e.g. `ols-bin."dev-2026-11"`)
 
 Available tags are listed in [`sources/odin.json`](sources/odin.json) and
 [`sources/ols.json`](sources/ols.json).
@@ -25,14 +25,17 @@ Available tags are listed in [`sources/odin.json`](sources/odin.json) and
 
 ## Usage
 
-### As a flake (default packages)
+### As a flake
+
+Each tag is exposed as a package named after it, without the `dev-` prefix
+(e.g. `odin-2026-12`, `ols-2026-11`, `ols-nightly`):
 
 ```sh
-# Latest pinned Odin compiler
-nix run github:ArMonarch/odin-overlay#odin -- version
+# Odin compiler, pinned to dev-2026-12
+nix run github:ArMonarch/odin-overlay#odin-2026-12 -- version
 
-# Latest pinned OLS language server
-nix build github:ArMonarch/odin-overlay#ols
+# OLS language server, pinned to dev-2026-11
+nix build github:ArMonarch/odin-overlay#ols-2026-11
 ```
 
 ### As an overlay in your own flake
@@ -52,8 +55,8 @@ nix build github:ArMonarch/odin-overlay#ols
   in {
     devShells.x86_64-linux.default = pkgs.mkShell {
       packages = [
-        pkgs.odin-bin."dev-2026-06".latest
-        pkgs.ols-bin."dev-2026-05".latest
+        pkgs.odin-bin."dev-2026-12"
+        pkgs.ols-bin."dev-2026-11"
       ];
     };
   };
