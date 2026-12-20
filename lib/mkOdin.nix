@@ -16,7 +16,7 @@ stdenvNoCC.mkDerivation {
     inherit url sha256;
   };
 
-  nativeBuildInputs = [makeBinaryWrapper];
+  nativeBuildInputs = [makeBinaryWrapper] ++ lib.optional stdenvNoCC.hostPlatform.isLinux clang;
 
   phases = ["unpackPhase" "installPhase"];
   installPhase = ''
@@ -30,6 +30,18 @@ stdenvNoCC.mkDerivation {
     # (the .zip releases, which wrap a dist.tar.gz).
     odinExe=$(find . -type f -name odin -print -quit)
     root=$(dirname "$odinExe")
+
+    ${lib.optionalString stdenvNoCC.hostPlatform.isLinux ''
+      # Linux releases ship vendor/stb/lib without the static archives that the
+      # stb bindings foreign-import, and the store is read-only, so build them
+      # here with Odin's own build files: build_stb.sh, or the Makefile that
+      # older releases have instead. macOS releases already include theirs.
+      if [ -f "$root/vendor/stb/src/build_stb.sh" ]; then
+        sh "$root/vendor/stb/src/build_stb.sh"
+      else
+        make -C "$root/vendor/stb/src"
+      fi
+    ''}
 
     mkdir -p $out/bin $out/libexec $out/share
 
